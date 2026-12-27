@@ -16,10 +16,31 @@ redirect_from:
 * <strong>博士生</strong>：要求诚实守信、工作认真负责。优先考虑满足以下条件的同学（本科或硕士）：以第一作者身份发表过CCFA/B类论文或在人工智能等相关领域取得同等水平的研究成果（若为硕士毕业生，该条件必须满足），具有良好的沟通能力、团队协作精神。
 * <strong>硕士生</strong>：要求诚实守信、工作认真负责，具备较强的动手能力，曾参加学科竞赛并取得优异成绩，若有论文发表经验者更佳，具有良好的沟通能力、团队协作精神。
 
-目前主要招三个方向的硕士或博士研究生，如有相关经验和兴趣请联系：
-* <strong>具身智能方向</strong>：主要研究模仿学习（包括但不限于ACT、Diffusion Policy、Flow Matching等）、VLA(视觉语言动作模型，OpenVLA、Pi0等)、VLN(视觉语言导航模型)等技术方向。
-* <strong>人工智能与3D服装生成方向</strong>：本研究聚焦于引入人工智能技术（包括大语言模型、AIGC等）来推动3D服装打板设计的发展，并探索其与工业级3D设计软件（如凌迪Style3D、CLO3D等）的深度融合，为智能化服装设计提供创新方案，同时可推荐至当前唯一已上线的国产3D服装设计软件——凌迪Style3D实习，未来可从事VR/AR行业、虚拟游戏角色设计、数字化时尚展示等前沿领域的工作。
-* <strong>生成式检索及其应用方向</strong>：本研究旨在利用生成式AI技术（包括自回归模型、扩散模型、流匹配模型等）实现以图搜图、图文互搜、组合检索和补充式检索功能，并探索其在多模态智能搜索、个性化推荐、动态内容生成及AI Agent集成方面的应用，推动其在电商、教育、医疗、时尚等领域的智能化与高效化发展。
+## 主要研究方向
+
+课题组面向以下三个方向招收博士生和硕士生，欢迎有相关经验或研究兴趣的同学联系。
+
+### 1. 具身智能与机器人学习
+
+* **机器人抓取与灵巧操作**：研究复杂环境下的自主抓取、精细操作、双臂协同及视触觉融合，探索如何通过模仿学习与强化学习获取操作技能，并将技能迁移到不同机器人平台。
+* **具身导航与空间智能**：研究视觉语言导航、无图导航、三维场景理解及空间推理，探索移动机器人如何在未知、动态的环境中自主探索、搜索目标、规划长程路径并完成移动操作。
+* **视觉语言动作模型与世界模型**：研究多模态表征、动作生成与物理环境动态建模，探索视觉语言动作模型（VLA）与世界模型的协同学习，使机器人能够预测动作后果并据此调整决策。
+
+### 2. 自主智能体、智能体工程与自我进化
+
+* **自主智能体与智能体工程（Harness Engineering）**：研究智能体架构、上下文管理、长期记忆、技能构建、工具调用及多智能体协作，探索如何通过运行环境设计和故障恢复机制提高长程任务的执行可靠性。
+* **机器人智能体（Robot-Use Agents）**：研究大模型驱动的机器人自主编程、技能调用与任务规划，探索智能体如何调用不同机器人平台的软硬件接口，并根据物理环境反馈在线纠错。
+* **递归式自我改进（Recursive Self-Improvement，RSI）**：研究智能体如何通过反思、经验积累与自动化评估改进代码、技能和工作流程，进一步探索智能体自主改进其架构与学习机制的方法。
+
+### 3. 多模态基础模型与生成式检索推理
+
+* **多模态表征与语义对齐**：研究图像、文本、视频等多模态信息的统一表征、细粒度语义理解及跨模态对齐。
+* **生成式检索与推荐**：探索基于生成模型与语义标识符的端到端检索、组合式检索及个性化推荐。
+* **智能体搜索与知识推理**：研究智能体驱动的自主搜索、多步检索、检索增强生成（RAG）及复杂知识推理。
+
+## 前期研究方向
+
+**人工智能与 3D 服装生成**：课题组曾研究生成式人工智能在服装智能打版、三维几何建模及数字化设计中的应用，探索与 Style3D、CLO3D 等工业级设计软件的融合。
 
 ---
 
@@ -31,11 +52,13 @@ I am looking for PhD students, Postdocs, and Research Assistants. If you are int
 
 Research Interests
 ======
-My research interests are Artificial Intelligence and Deep Learning. Some specific research topics of mine are as follows:
-* Artificial Intelligence for Smart Fashion
-* Deep Learning on Medical Image Analysis
-* Multimodal Information Retrieval
-* Visual and Language Model for Navigation and Manipulation
+* **Embodied AI and Robot Learning** — robotic grasping and dexterous manipulation, embodied navigation and spatial intelligence, vision-language-action models and world models.
+* **Autonomous Agents, Harness Engineering and Self-Improvement** — agent architectures and execution environments, robot-use agents, and recursive self-improvement (RSI).
+* **Multimodal Foundation Models, Generative Retrieval and Reasoning** — multimodal representation and semantic alignment, generative retrieval and recommendation, agentic search and knowledge reasoning.
+
+**Additional research interest:** Deep learning for medical image analysis.
+
+**Previous research:** AI for 3D garment generation and smart fashion.
 
 See the examples on the "Research" page.
 
