@@ -44,4 +44,22 @@ const clips=[['pi05-demo','π0.5 · 双臂协作整理织物'],['steernav','Stee
 const v=document.querySelector('video'),cover=document.querySelector('.cover');
 function move(d){i=(i+d+3)%3;v.pause();v.controls=false;cover.hidden=false;let path='/images/mbot-'+clips[i][0];v.poster=path+'.jpg';v.src=path+'.mp4';document.querySelector('#cap').textContent=clips[i][1];document.querySelector('#num').textContent='0'+(i+1)+' / 03'}
 cover.onclick=()=>{cover.hidden=true;v.controls=true;v.play().catch(()=>{cover.hidden=false})};v.onended=()=>move(0)
-</script></body></html>
+</script><script>
+(async()=>{
+ if(location.hostname!=='mingbozhao.github.io'||navigator.globalPrivacyControl||navigator.doNotTrack==='1')return;
+ let id=crypto.randomUUID();
+ try{
+  const stored=JSON.parse(localStorage.getItem('mz-analytics')||'null');
+  if(stored?.until>Date.now())id=stored.id;
+  else localStorage.setItem('mz-analytics',JSON.stringify({id,until:Date.now()+30*86400000}));
+ }catch{}
+ const result=await fetch('https://mingbo-site-stats.mz-analytics.workers.dev/visit',{method:'POST',body:'0:'+id,credentials:'omit',referrerPolicy:'origin',keepalive:true});
+ const {total}=await result.json();
+ if(Number.isSafeInteger(total)&&location.pathname==='/'){
+  const label=document.createElement('span');
+  label.textContent='浏览量 '+total.toLocaleString('en-US');
+  document.querySelector('footer')?.append(label);
+ }
+})().catch(()=>{});
+</script>
+</body></html>
