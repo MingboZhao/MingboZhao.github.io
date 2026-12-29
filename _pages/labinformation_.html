@@ -32,5 +32,4 @@ document.querySelectorAll('.movie').forEach(b=>b.onclick=()=>show(b.dataset.file
 function select(key){document.querySelectorAll('.panel').forEach(p=>p.hidden=p.id!==key);document.querySelectorAll('[data-key]').forEach(a=>a.setAttribute('aria-current',a.dataset.key===key))}
 function sync(){let k=location.hash.slice(1);if(Array.from(document.querySelectorAll('.panel')).some(p=>p.id===k)){select(k);$('#projects').scrollIntoView()}else if(!$('.panel:not([hidden])')||!$('[aria-current=true]'))select('mapless-nav')}
 document.querySelectorAll('[data-key]').forEach(a=>a.onclick=e=>{e.preventDefault();select(a.dataset.key);history.replaceState(null,'',a.getAttribute('href'))});window.onhashchange=sync;sync()
-</script><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "49140858876842c98a3e70f39cf2169b"}'></script>
-</html>
+</script></html>

@@ -44,5 +44,4 @@ const clips=[['pi05-demo','π0.5 · 双臂协作整理织物'],['steernav','Stee
 const v=document.querySelector('video'),cover=document.querySelector('.cover');
 function move(d){i=(i+d+3)%3;v.pause();v.controls=false;cover.hidden=false;let path='/images/mbot-'+clips[i][0];v.poster=path+'.jpg';v.src=path+'.mp4';document.querySelector('#cap').textContent=clips[i][1];document.querySelector('#num').textContent='0'+(i+1)+' / 03'}
 cover.onclick=()=>{cover.hidden=true;v.controls=true;v.play().catch(()=>{cover.hidden=false})};v.onended=()=>move(0)
-</script><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "49140858876842c98a3e70f39cf2169b"}'></script>
-</body></html>
+</script></body></html>
